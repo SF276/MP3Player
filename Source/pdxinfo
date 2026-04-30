@@ -1,0 +1,7 @@
+name=MP3 Player
+author=Daniel
+description=A simple MP3 player for Playdate.
+bundleID=com.ri604.mp3player
+version=0.1
+buildNumber=1
+imagePath=
